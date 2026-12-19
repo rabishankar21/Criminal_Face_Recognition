@@ -1,0 +1,20 @@
+# Core Web Application
+Flask==3.1.3
+
+# Computer Vision & Numerical Computing
+opencv-python==4.13.0.90
+numpy==2.4.1
+pillow==12.1.0
+
+# Deep Learning & Model Storage
+tensorflow==2.20.0
+keras==3.13.1
+h5py==3.15.1
+
+# Data Splitting, Evaluation & Visualization
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# Audio Alarm Alert
+playsound==1.3.0
